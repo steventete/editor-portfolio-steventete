@@ -1,0 +1,166 @@
+{
+  "metadata": {
+    "title": "Steven Tete | Professional Video Editor",
+    "description": "Video editor with 5 years of experience specializing in storytelling, retention, and high-impact content."
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "work": "Work",
+    "process": "Process",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Steven Tete",
+    "tagline": "I don't edit videos.",
+    "taglineHighlight": "I build content that retains attention.",
+    "description": "Professional video editor, {age} years old, specialized in transforming ideas into visual stories that connect, retain, and convert.",
+    "cta": "See my work",
+    "ctaSecondary": "Let's talk"
+  },
+  "about": {
+    "label": "About me",
+    "title": "More than an editor,",
+    "titleHighlight": "a strategic ally",
+    "paragraph1": "With 5 years of experience in the video industry, I've worked with content creators, brands, and entrepreneurs who seek more than clean cuts.",
+    "paragraph2": "My approach goes beyond technique: I understand how algorithms work, what retains audiences, and how narrative pacing can transform an ordinary video into standout content.",
+    "paragraph3": "From Colombia, I work remotely with clients worldwide, always with punctuality, clear communication, and a genuine commitment to each project.",
+    "stats": {
+      "experience": "Years of experience",
+      "projects": "Completed projects",
+      "clients": "Satisfied clients",
+      "retention": "Retention improvement"
+    }
+  },
+  "skills": {
+    "label": "Skills",
+    "title": "Tools in service of",
+    "titleHighlight": "real results",
+    "description": "Software is just the medium. What really matters is how I use it to improve your content.",
+    "items": {
+      "premiere": {
+        "name": "Adobe Premiere Pro",
+        "description": "Professional editing, optimized workflows, and delivery in any format."
+      },
+      "afterEffects": {
+        "name": "Adobe After Effects",
+        "description": "Advanced motion graphics, animations, and visual effects that elevate the narrative."
+      },
+      "photoshop": {
+        "name": "Adobe Photoshop",
+        "description": "Thumbnails that convert, custom graphics, and image correction."
+      },
+      "audition": {
+        "name": "Adobe Audition",
+        "description": "Crystal clear audio, professional mixing, and noise removal."
+      },
+      "davinci": {
+        "name": "DaVinci Resolve",
+        "description": "Cinematic color correction and alternative workflows."
+      }
+    },
+    "capabilities": {
+      "title": "What I really improve",
+      "retention": {
+        "title": "Retention",
+        "description": "I structure content to keep the audience hooked until the end."
+      },
+      "pacing": {
+        "title": "Pacing",
+        "description": "Perfect timing between every cut, transition, and impact moment."
+      },
+      "storytelling": {
+        "title": "Storytelling",
+        "description": "I transform information into narratives that connect emotionally."
+      },
+      "engagement": {
+        "title": "Engagement",
+        "description": "Content designed to generate comments, likes, and shares."
+      }
+    }
+  },
+  "projects": {
+    "label": "Projects",
+    "title": "Results that",
+    "titleHighlight": "speak for themselves",
+    "description": "Every project is an opportunity to prove that good editing makes the difference.",
+    "filters": {
+      "all": "All",
+      "shortForm": "Short-form",
+      "longForm": "Long-form"
+    },
+    "viewProject": "View project",
+    "result": "Result"
+  },
+  "process": {
+    "label": "Process",
+    "title": "How I work to",
+    "titleHighlight": "guarantee results",
+    "description": "A clear and structured process is the foundation of every successful project.",
+    "steps": {
+      "discovery": {
+        "title": "Discovery",
+        "description": "I understand your brand, audience, and goals. I analyze your current content and define the editing strategy."
+      },
+      "planning": {
+        "title": "Planning",
+        "description": "We structure the project together. We define timelines, deliverables, and clear expectations."
+      },
+      "editing": {
+        "title": "Editing",
+        "description": "The creative process begins. I apply retention, pacing, and storytelling techniques to maximize impact."
+      },
+      "review": {
+        "title": "Review",
+        "description": "First cut presentation with room for feedback. Unlimited adjustments until your total satisfaction."
+      },
+      "delivery": {
+        "title": "Delivery",
+        "description": "Export optimized for each platform. Files ready to publish and shine."
+      }
+    }
+  },
+  "testimonials": {
+    "label": "Testimonials",
+    "title": "What those who",
+    "titleHighlight": "trust me say",
+    "items": {
+      "testimonial1": {
+        "quote": "Steven completely transformed my channel's performance. Retention went up 40% in the first month.",
+        "author": "TP Resurrection",
+        "role": "Content creator, YouTube"
+      },
+      "testimonial2": {
+        "quote": "Professional, punctual, and with an incredible eye for detail. My content has never looked better.",
+        "author": "TecnoZet",
+        "role": "Tech YouTuber"
+      },
+      "testimonial3": {
+        "quote": "The rhythm and narrative that Steven brings to my videos is exactly what I needed to stand out.",
+        "author": "Andrés de Jesús",
+        "role": "Content creator"
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to take your content",
+    "titleHighlight": "to the next level?",
+    "description": "Don't let your message get lost in the noise. Let's work together to create content that truly connects.",
+    "button": "Let's start working",
+    "availability": "Limited availability"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's talk about",
+    "titleHighlight": "your next project",
+    "description": "I'm here to help you create content that makes a difference.",
+    "email": "Email",
+    "instagram": "Instagram",
+    "cta": "Send message"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "madeWith": "Designed with passion from Colombia"
+  }
+}

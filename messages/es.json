@@ -1,0 +1,166 @@
+{
+  "metadata": {
+    "title": "Steven Tete | Editor de Video Profesional",
+    "description": "Editor de video con 5 años de experiencia especializado en storytelling, retención y contenido de alto impacto."
+  },
+  "nav": {
+    "about": "Sobre mí",
+    "skills": "Habilidades",
+    "work": "Proyectos",
+    "process": "Proceso",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Steven Tete",
+    "tagline": "No edito videos.",
+    "taglineHighlight": "Construyo contenido que retiene la atención.",
+    "description": "Editor de video profesional con {age} años, especializado en transformar ideas en historias visuales que conectan, retienen y convierten.",
+    "cta": "Ver mi trabajo",
+    "ctaSecondary": "Hablemos"
+  },
+  "about": {
+    "label": "Sobre mí",
+    "title": "Más que un editor,",
+    "titleHighlight": "un aliado estratégico",
+    "paragraph1": "Con 5 años de experiencia en la industria del video, he trabajado con creadores de contenido, marcas y emprendedores que buscan algo más que cortes limpios.",
+    "paragraph2": "Mi enfoque va más allá de la técnica: entiendo cómo funcionan los algoritmos, qué retiene a la audiencia y cómo el ritmo narrativo puede transformar un video ordinario en contenido que destaca.",
+    "paragraph3": "Desde Colombia, trabajo de forma remota con clientes de todo el mundo, siempre con puntualidad, comunicación clara y un compromiso genuino con cada proyecto.",
+    "stats": {
+      "experience": "Años de experiencia",
+      "projects": "Proyectos completados",
+      "clients": "Clientes satisfechos",
+      "retention": "Mejora en retención"
+    }
+  },
+  "skills": {
+    "label": "Habilidades",
+    "title": "Herramientas al servicio de",
+    "titleHighlight": "resultados reales",
+    "description": "El software es solo el medio. Lo que realmente importa es cómo lo uso para mejorar tu contenido.",
+    "items": {
+      "premiere": {
+        "name": "Adobe Premiere Pro",
+        "description": "Edición profesional, flujos de trabajo optimizados y entrega en cualquier formato."
+      },
+      "afterEffects": {
+        "name": "Adobe After Effects",
+        "description": "Motion graphics avanzado, animaciones y efectos visuales que elevan la narrativa."
+      },
+      "photoshop": {
+        "name": "Adobe Photoshop",
+        "description": "Thumbnails que convierten, gráficos personalizados y corrección de imagen."
+      },
+      "audition": {
+        "name": "Adobe Audition",
+        "description": "Audio cristalino, mezcla profesional y eliminación de ruido."
+      },
+      "davinci": {
+        "name": "DaVinci Resolve",
+        "description": "Corrección de color cinematográfica y flujos de trabajo alternativos."
+      }
+    },
+    "capabilities": {
+      "title": "Lo que realmente mejoro",
+      "retention": {
+        "title": "Retención",
+        "description": "Estructuro el contenido para mantener a la audiencia enganchada hasta el final."
+      },
+      "pacing": {
+        "title": "Ritmo",
+        "description": "El timing perfecto entre cada corte, transición y momento de impacto."
+      },
+      "storytelling": {
+        "title": "Storytelling",
+        "description": "Transformo información en narrativas que conectan emocionalmente."
+      },
+      "engagement": {
+        "title": "Engagement",
+        "description": "Contenido diseñado para generar comentarios, likes y compartidos."
+      }
+    }
+  },
+  "projects": {
+    "label": "Proyectos",
+    "title": "Resultados que",
+    "titleHighlight": "hablan por sí solos",
+    "description": "Cada proyecto es una oportunidad de demostrar que el buen editing marca la diferencia.",
+    "filters": {
+      "all": "Todos",
+      "shortForm": "Short-form",
+      "longForm": "Long-form"
+    },
+    "viewProject": "Ver proyecto",
+    "result": "Resultado"
+  },
+  "process": {
+    "label": "Proceso",
+    "title": "Cómo trabajo para",
+    "titleHighlight": "garantizar resultados",
+    "description": "Un proceso claro y estructurado es la base de cada proyecto exitoso.",
+    "steps": {
+      "discovery": {
+        "title": "Descubrimiento",
+        "description": "Entiendo tu marca, audiencia y objetivos. Analizo tu contenido actual y defino la estrategia de edición."
+      },
+      "planning": {
+        "title": "Planificación",
+        "description": "Estructuramos el proyecto juntos. Definimos tiempos, entregables y expectativas claras."
+      },
+      "editing": {
+        "title": "Edición",
+        "description": "El proceso creativo comienza. Aplico técnicas de retención, ritmo y storytelling para maximizar el impacto."
+      },
+      "review": {
+        "title": "Revisión",
+        "description": "Presentación del primer corte con espacio para feedback. Ajustes ilimitados hasta tu satisfacción total."
+      },
+      "delivery": {
+        "title": "Entrega",
+        "description": "Exportación optimizada para cada plataforma. Archivos listos para publicar y brillar."
+      }
+    }
+  },
+  "testimonials": {
+    "label": "Testimonios",
+    "title": "Lo que dicen",
+    "titleHighlight": "quienes confían en mí",
+    "items": {
+      "testimonial1": {
+        "quote": "Steven transformó completamente el rendimiento de mi canal. La retención subió un 40% en el primer mes.",
+        "author": "TP Resurrection",
+        "role": "Creador de contenido, YouTube"
+      },
+      "testimonial2": {
+        "quote": "Profesional, puntual y con un ojo increíble para el detalle. Mi contenido nunca se vio mejor.",
+        "author": "TecnoZet",
+        "role": "Tech YouTuber"
+      },
+      "testimonial3": {
+        "quote": "El ritmo y la narrativa que Steven aporta a mis videos es exactamente lo que necesitaba para destacar.",
+        "author": "Andrés de Jesús",
+        "role": "Creador de contenido"
+      }
+    }
+  },
+  "cta": {
+    "title": "¿Listo para llevar tu contenido",
+    "titleHighlight": "al siguiente nivel?",
+    "description": "No dejes que tu mensaje se pierda en el ruido. Trabajemos juntos para crear contenido que realmente conecte.",
+    "button": "Empecemos a trabajar",
+    "availability": "Disponibilidad limitada"
+  },
+  "contact": {
+    "label": "Contacto",
+    "title": "Hablemos de",
+    "titleHighlight": "tu próximo proyecto",
+    "description": "Estoy aquí para ayudarte a crear contenido que marque la diferencia.",
+    "email": "Email",
+    "instagram": "Instagram",
+    "cta": "Enviar mensaje"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "madeWith": "Diseñado con pasión desde Colombia"
+  }
+}

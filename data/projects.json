@@ -1,0 +1,61 @@
+{
+  "projects": [
+    {
+      "id": "andres-jesus-1",
+      "title": "iPhone 16 Pro en 2026: Vale la pena comprarlo?",
+      "type": "long-form",
+      "thumbnail": "https://i.ytimg.com/vi/BzvrqTIpOxc/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLBHZafoc27SfJMQsJF_2DoWDgjMJw",
+      "platform": "YouTube",
+      "result": "3x engagement",
+      "hook_type": "storytelling",
+      "client": "Andrés de Jesús",
+      "description": {
+        "es": "Segmento de podcast editado para maximizar el impacto emocional.",
+        "en": "Podcast segment edited to maximize emotional impact."
+      }
+    },
+    {
+      "id": "tecnoZet-1",
+      "title": "El FIN de CARGAR tu CELULAR | BATERÍAS del FUTURO (2025) 😨",
+      "type": "long-form",
+      "thumbnail": "https://i.ytimg.com/vi/roRuGwoh0PM/maxresdefault.jpg",
+      "platform": "YouTube",
+      "result": "+120K vistas",
+      "hook_type": "educational",
+      "client": "TecnoZet",
+      "description": {
+        "es": "Review tecnológico con edición dinámica que superó las expectativas de visualizaciones.",
+        "en": "Tech review with dynamic editing that exceeded viewing expectations."
+      }
+    },
+
+    {
+      "id": "adrian-marin-1",
+      "title": "¿Cuánto cuesta viajar en el Star of the Seas?",
+      "type": "short-form",
+      "thumbnail": "https://instagram.fbaq1-1.fna.fbcdn.net/v/t51.82787-15/649751063_18094725692073399_8853196592232617852_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&ig_cache_key=Mzg0OTMzODkzNzU1NTI4NTc1NjE4MDk0NzI1Njk1MDczMzk5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjg2NC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=zYyLLeWI5t4Q7kNvwHDxlU3&_nc_oc=Adr5LQ54vFDim9ykKerqoNe7OnfNHEgbUXWUQiiTzVhqAjW8oN23HUpJhLqJTX4k4F4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbaq1-1.fna&_nc_gid=4NrIfgWlEnm63fbwjdLydg&_nc_ss=7a22e&oh=00_Af8HfTTy2wk-OWblsOU2Ywd9STfrQ7JMZUV1shkXO87NTw&oe=6A3B9A19",
+      "platform": "Instagram",
+      "result": "+85K alcance",
+      "hook_type": "viral",
+      "client": "Adrián Marín",
+      "description": {
+        "es": "Reel de viajes con transiciones fluidas y ritmo perfecto para Instagram.",
+        "en": "Travel reel with smooth transitions and perfect rhythm for Instagram."
+      }
+    },
+    {
+      "id": "simplettech-1",
+      "title": "La historia del PNG: el FORMATO que destronó al GIF para siempre",
+      "type": "long-form",
+      "thumbnail": "https://i.ytimg.com/vi/dan-XJ1VP_g/maxresdefault.jpg",
+      "platform": "YouTube",
+      "result": "+200% suscriptores",
+      "hook_type": "tutorial",
+      "client": "SimpleTTech",
+      "description": {
+        "es": "Tutorial de edición que demostró expertise y generó crecimiento de canal.",
+        "en": "Editing tutorial that demonstrated expertise and generated channel growth."
+      }
+    }
+  ]
+}
